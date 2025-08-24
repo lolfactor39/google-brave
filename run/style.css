@@ -1,0 +1,8 @@
+body {
+    transition: background 0.3s ease;
+}
+
+#searchform, .gLFyf {
+    background: rgba(255,255,255,0.8) !important;
+    border-radius: 8px !important;
+}

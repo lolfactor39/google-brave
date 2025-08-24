@@ -1,0 +1,24 @@
+{
+  "manifest_version": 3,
+  "name": "Google New Tab with Custom Background",
+  "version": "1.0",
+  "description": "Overrides new tab to Google, custom background, and focuses search bar",
+  "permissions": ["storage", "tabs"],
+  "chrome_url_overrides": {
+    "newtab": "newtab.html"
+  },
+  "action": {
+    "default_popup": "popup.html",
+    "default_title": "Upload Background"
+  },
+  "content_scripts": [
+    {
+      "matches": ["*://www.google.com/*"],
+      "js": ["content.js"],
+      "css": ["style.css"]
+    }
+  ],
+  "background": {
+    "service_worker": "background.js"
+  }
+}
